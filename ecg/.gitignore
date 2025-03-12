@@ -2,9 +2,12 @@
 __pycache__/
 *.py[cod]
 *$py.class
-
+*.csv
 # C extensions
 *.so
+
+# macOS system files
+.DS_Store
 
 # Distribution / packaging
 .Python

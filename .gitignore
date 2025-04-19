@@ -3,6 +3,12 @@ __pycache__/
 *.py[cod]
 *$py.class
 *.csv
+# .gitignore
+*.pyc
+*.ipynb_checkpoints/
+.env
+.DS_Store
+
 # C extensions
 *.so
 

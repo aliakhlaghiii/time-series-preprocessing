@@ -12,14 +12,51 @@ Visualization: Plotted both raw and processed signals using static and interacti
 This workflow provides a foundation for building robust signal processing pipelines in biomedical applications, especially where clean and reliable data are crucial for accurate monitoring and diagnosis.
 
 ## Libraries and modules used
-yaml
-vitaldb
-pandas
-numpy
-matplotlib.pyplot
-scipy.interpolate
-plotly.express
-Dash
-ipywidgets
-plotly.graph_objs
-from scipy.signal import medfilt
+- yaml: Parses external config files in YAML format.
+- vitaldb: Loads and handles .vital biomedical signal files.
+- pandas: Manages and processes tabular data.
+- numpy: Performs numerical operations on arrays.
+- matplotlib.pyplot: Plots static signal visualizations.
+- scipy.interpolate: Interpolates missing signal values.
+- plotly.express: Creates quick, interactive plots.
+- Dash: Builds interactive web dashboards.
+- ipywidgets: Adds interactive controls to notebooks.
+- plotly.graph_objs: Enables detailed, custom plots.
+- medfilt (from scipy.signal): Applies median filter to smooth signals.
+
+## Installation
+```bash
+git clone https://github.com/aliakhlaghiii/Programming-III.git
+```
+
+## Setup virtual environment
+#### Windows
+```bash
+python -m venv venv
+venv\Scripts\activate
+```
+
+#### Mac/Linux
+```bash
+python3 -m venv venv
+source venv/bin/activate
+```
+## Install dependencies
+```bash
+pip install yaml vitaldb pandas numpy matplotlib.pyplot scipy.interpolate plotly.express Dash ipywidgets plotly.graph_objs scipy.signal
+```
+## Files and modules
+### logbook
+- config.yaml: Configuration file with data path
+- logbook.ipynb: A notebook with inspections and analysis 
+### scripts
+- scripts/parser.py: Load, clean and reformat the data
+- scripts/analysis.py: Functions and methods to analyse the data
+### results
+plots.pdf: Generated plots
+### REPORT.md
+Small report with research question, method explanation and results
+
+## Contact
+- **Author:** Ali Akhlaghi
+- **Email:** a.akhlaghi@st.hanze.nl

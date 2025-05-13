@@ -57,6 +57,13 @@ plots.pdf: Generated plots
 ### REPORT.md
 Small report with research question, method explanation and results
 
+## Reference
+- https://www.nature.com/articles/s41597-022-01411-5/tables/3
+- https://physionet.org/content/vitaldb/1.0.0
+- https://vitaldb.net/dataset/#h.y1yyuwuwpa9c
+- http://chatgpt.com
+- https://fileinfo.com/extension/vital
+  
 ## Contact
 - **Author:** Ali Akhlaghi
 - **Email:** a.akhlaghi@st.hanze.nl

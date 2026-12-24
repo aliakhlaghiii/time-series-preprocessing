@@ -1,1 +1,2 @@
-path: "/users/ali/downloads/0340.vital"
+# Path to the VitalDB recording, relative to this file (see README, "Get the data")
+path: "../data/0340.vital"
